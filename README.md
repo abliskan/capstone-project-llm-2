@@ -1,1 +1,1 @@
-# capstone-project-llm-2
+# AI-Powered Financial Decision Intelligence
